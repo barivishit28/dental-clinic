@@ -22,7 +22,21 @@ function App() {
       <FAQ />
       <Contact />
       </main> 
-      <Footer />   
+      <Footer />  
+      <>
+  <div className="w-full py-4 text-center bg-[#efefea] text-sm text-gray-600">
+    Developed with ❤️ by{" "}
+    <a
+      href="https://heyvishit.vercel.app/"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="font-semibold text-gray-900 hover:text-blue-600 transition-colors underline underline-offset-4"
+    >
+      Vishit Bari
+    </a>
+  </div>
+</>
+    </>
     </>
   );
 }
